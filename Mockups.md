@@ -50,6 +50,13 @@
 ![Pop Up to user to choose hotel to dissolve](https://github.com/user-attachments/assets/788c72e1-e5de-46be-a5ec-5f8bdd6da1ed)
 ![Highlight the user choice and confirm the dissolving](https://github.com/user-attachments/assets/802b2a42-0bda-47e0-bc01-bac009ce3f52)
 
+## Ending Game Scenario
+
+![When all hotels are stable](https://github.com/user-attachments/assets/faf5a5f5-cf20-4bf8-a33f-70980cd9fd99)
+![When one hotel has chain of 41 tiles](https://github.com/user-attachments/assets/23229e03-42da-4ed0-8300-42fe2ada605d)
+
+
+
 
 
 
