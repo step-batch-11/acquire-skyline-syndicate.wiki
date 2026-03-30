@@ -38,6 +38,27 @@
 
 ![Before merging](https://github.com/user-attachments/assets/e0b0474a-9791-43f6-bb94-f2b48b29a17a)
 ![Placing the tile for merging](https://github.com/user-attachments/assets/3015c742-fe47-4192-bc59-2a78e5657a8a)
+![Notification of merging and getting the pop up](https://github.com/user-attachments/assets/cbbb752c-01f3-4f8f-8ce1-dc121a18fcaf)
+![Showing the pop up to all players on turns](https://github.com/user-attachments/assets/09b8a4eb-dda7-4562-8982-bb057a03a269)
+![User is ready to buy stocks after merging](https://github.com/user-attachments/assets/b0295159-62a9-4b66-8cee-9f579165f06a)
+
+
+## Merging when two hotels have same hotel chain
+
+![before Merging](https://github.com/user-attachments/assets/2322bc7b-c6df-4567-bd47-4147d8a57952)
+![Placing the tile to merge](https://github.com/user-attachments/assets/6c2e3f99-4104-4500-becb-c51bd2e9cdf7)
+![Pop Up to user to choose hotel to dissolve](https://github.com/user-attachments/assets/788c72e1-e5de-46be-a5ec-5f8bdd6da1ed)
+![Highlight the user choice and confirm the dissolving](https://github.com/user-attachments/assets/802b2a42-0bda-47e0-bc01-bac009ce3f52)
+
+
+
+
+
+
+
+
+
+
 
 
 
