@@ -34,6 +34,14 @@
 
 ![Represent the hotel which is stable](https://github.com/user-attachments/assets/2335be37-0baa-4c1c-b506-a63ea4ae52c1)
 
+## Simple Merge scenario
+
+![Before merging](https://github.com/user-attachments/assets/e0b0474a-9791-43f6-bb94-f2b48b29a17a)
+![Placing the tile for merging](https://github.com/user-attachments/assets/3015c742-fe47-4192-bc59-2a78e5657a8a)
+
+
+
+
 
 
 
