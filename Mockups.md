@@ -14,6 +14,36 @@
 ![Buying stocks](https://github.com/user-attachments/assets/6302f118-0a20-4962-972a-838f8a15fe2b)
 ![Turn is finished](https://github.com/user-attachments/assets/96e47d35-83d4-4be5-9909-f1361fb23280)
 
+## Buying scenario of variety stocks
+
+![Choosing stocks of multiple hotels](https://github.com/user-attachments/assets/7493fae7-d6e6-491d-a081-818828576cff)
+![Buying stocks](https://github.com/user-attachments/assets/4b43640a-1ee6-434c-a23e-e34b2f505023)
+![Turn is finished](https://github.com/user-attachments/assets/b19d81fb-ef3f-4cc6-8843-ba070a68ec48)
+
+## When the hotels stocks is sold out
+
+![Informing that stocks are sold out](https://github.com/user-attachments/assets/ea6f0e17-fd64-4e06-bf4d-34ee77195111)
+![Disabling cart of sold out hotel](https://github.com/user-attachments/assets/ccc35888-4942-43f7-be44-af5be28fc042)
+
+## Expanding hotel chain
+
+![Placing a tile for expansion](https://github.com/user-attachments/assets/99bec68a-5604-40ac-bcf3-2f23f29335c4)
+![Update the board and stocks prise of expanded hotel](https://github.com/user-attachments/assets/660b848d-a675-4ce9-93c7-e2a4f831d807)
+
+## Stable Hotel Chain
+
+![Represent the hotel which is stable](https://github.com/user-attachments/assets/2335be37-0baa-4c1c-b506-a63ea4ae52c1)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
